@@ -2,6 +2,8 @@
 
 Team 02’s project portfolio for a wearable knee airbag. The site covers the design, assembly sequence, and bench tests.
 
+[Visit the live portfolio](https://wearable-airbag-design-portfolio.smokylight128.chatgpt.site)
+
 ## Run locally
 
 Open `dist/index.html` in a browser. To serve the same files over HTTP, run this command from the repository root and visit `http://localhost:8000`.
